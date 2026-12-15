@@ -13,7 +13,7 @@ padding: 15px; background-color: rgb(248, 249, 213); max-width: 700px; margin: a
 box-shadow: 3px 3px 2px black; border-bottom-left-radius: 15px; border-bottom-right-radius: 15px;}
 
 #principal {text-align: center; color: var(--cortitulo); 
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: 75px; max-width: 750px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: 75px; max-width: 750px; overflow-wrap: break-word;
 text-shadow: 10px 10px 10px rgb(0, 0, 0);}
 #subtitulo {border-radius: 15px; color: #B82E20; text-shadow: 2px 2px 1px black; border: 5px solid black; background-color: rgb(255, 255, 162);}
 #antedeguemon {width: 250px; height: 250px; box-shadow: 2px 2px 1px black; border: 5px solid black; border-radius: 30px;}
