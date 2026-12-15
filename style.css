@@ -27,9 +27,9 @@ p { font-size: 14px; text-align: justify; line-height: 2em;}
 
 body {background-color: var(--cordefundo);}
 
-img {display: block; margin: auto; border: 5px solid black; border-radius: 15px;}
+img {display: block; margin: auto; border: 5px solid black; border-radius: 15px; max-width: 750px; max-height: 750px;}
 
-main img.alo-antedeguemon {max-width: 250px; max-height: 250px; display: block; text-align: center; margin: auto;}
+main img.alo-antedeguemon {max-width: 250px; max-height: 250px; display: block; text-align: center; margin: auto; min-width: auto; min-height: auto;}
 
 iframe {margin: auto; text-align: center; display: flex; align-items: center; width: 700; height: 462;}
 
