@@ -27,11 +27,11 @@ p { font-size: 14px; text-align: justify; line-height: 2em;}
 
 body {background-color: var(--cordefundo);}
 
-img {display: block; margin: auto; border: 5px solid black; border-radius: 15px; max-width: auto; max-height: auto; }
+img {display: block; margin: auto; border: 5px solid black; border-radius: 15px; max-width: 500px; max-height: 500px; }
 
-main img.alo-antedeguemon {max-width: 250px auto; max-height: 250px auto; display: block; text-align: center; margin: auto; min-width: auto; min-height: auto;}
+main img.alo-antedeguemon {max-width: 250px auto; max-height: 250px auto; display: block; text-align: center; margin: auto; min-width: auto; min-height: auto; border-radius: 25px; border: 15px;}
 
-iframe {margin: auto; text-align: center; display: flex; align-items: center; width: 700; height: 462;}
+iframe {margin: auto; text-align: center; display: flex; align-items: center; max-width: 700; max-height: 462;}
 
 table, th, tr, td {border-collapse: collapse; border: 1px solid black; 
     text-align: center; border-spacing: 0; padding: 5px; margin: auto; font-weight: bolder; color: yellow; 
